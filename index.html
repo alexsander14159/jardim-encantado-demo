@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123d32">
+  <meta name="description" content="Prévia conceitual de uma página para apresentar o Encanto Verde Buffet e Recepções.">
+  <title>Encanto Verde — Conceito demonstrativo</title>
+  <style>
+    :root{--forest:#123d32;--deep:#09271f;--sage:#c5d7c5;--cream:#f6f4ed;--gold:#c6a76a;--ink:#21362e;--muted:#64736b;--white:#fff;--shadow:0 18px 50px #0a2b2018}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}
+    .demo{position:sticky;top:0;z-index:20;background:#f7e8c9;color:#553d19;text-align:center;padding:9px 14px;font-size:12px;font-weight:700;letter-spacing:.02em}
+    .nav{position:absolute;z-index:5;top:40px;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:24px clamp(22px,6vw,92px);color:#fff}.brand{display:flex;align-items:center;gap:12px;font-family:Georgia,serif;font-size:21px;letter-spacing:.02em}.brand-mark{display:grid;place-items:center;width:38px;height:38px;border:1px solid #ffffff9c;border-radius:50%;font-family:Georgia,serif;font-size:15px;color:#f4dbab}.navlinks{display:flex;gap:31px;font-size:13px;color:#ffffffd9}.navlinks a:hover{color:#f2d59c}.nav-cta{border:1px solid #ffffffad;border-radius:999px;padding:11px 18px;font-size:12px;color:#fff}
+    .hero{position:relative;min-height:680px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,#061b16dc 0%,#0a211ab0 45%,#0d261b30 100%),url('hero-evento.png') center/cover no-repeat}.hero:after{content:"";position:absolute;inset:auto 0 0;height:150px;background:linear-gradient(transparent,var(--cream))}.hero-copy{position:relative;z-index:2;width:min(650px,100%);padding:120px clamp(24px,9vw,140px) 130px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.22em;color:#f0d49c;font-weight:700}.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(49px,7vw,88px);line-height:.99;letter-spacing:-.045em;margin:22px 0}.hero p{max-width:440px;color:#f4f2e9d9;font-size:16px;line-height:1.75}.actions{display:flex;align-items:center;gap:13px;margin-top:32px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:15px 23px;background:var(--gold);color:#1f3028;font-weight:700;font-size:13px;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}.btn-outline{background:#ffffff10;color:#fff;border:1px solid #ffffff9c}.hero-note{margin-top:24px;font-size:11px;color:#ffffffa6}
+    .section{padding:92px clamp(22px,8vw,120px)}.intro{display:grid;grid-template-columns:.9fr 1.1fr;gap:7vw;align-items:center}.section-kicker{color:#8b764c;text-transform:uppercase;letter-spacing:.2em;font-size:10px;font-weight:800}.section h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(37px,4.6vw,58px);font-weight:400;line-height:1.05;letter-spacing:-.035em;margin:18px 0;color:var(--forest)}.intro p{color:var(--muted);font-size:15px;line-height:1.8;max-width:520px}.intro-card{position:relative;border-radius:4px;overflow:hidden;min-height:370px;background:linear-gradient(180deg,#123d3210,#09271fa8),url('hero-evento.png') 70% center/cover}.intro-card span{position:absolute;bottom:24px;left:26px;color:white;font-family:Georgia,serif;font-size:20px}
+    .experiences{background:#e9eee6}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:35px}.section-head h2{max-width:520px;margin-bottom:0}.section-head p{max-width:330px;color:var(--muted);line-height:1.7;font-size:14px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{position:relative;min-height:335px;padding:26px;background:var(--forest);color:#fff;overflow:hidden;display:flex;flex-direction:column;justify-content:end;box-shadow:var(--shadow)}.card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#071a14ed 0%,#071a1461 48%,#071a1410 100%),url('hero-evento.png') center/cover;opacity:.86;transition:transform .55s}.card:nth-child(2):before{background-position:70% center;filter:hue-rotate(18deg)}.card:nth-child(3):before{background-position:30% center;filter:saturate(.78)}.card:hover:before{transform:scale(1.045)}.card>*{position:relative}.card small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#f1dcae}.card h3{font-family:Georgia,serif;font-size:30px;font-weight:400;margin:12px 0 7px}.card p{font-size:13px;line-height:1.6;color:#ffffffc9;margin:0;max-width:300px}
+    .details{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center}.details-panel{background:var(--forest);color:#fff;padding:clamp(30px,5vw,64px)}.details-panel h2{color:#fff}.details-panel p{line-height:1.8;color:#ffffffc4;font-size:14px}.detail-list{display:grid;gap:18px;margin-top:28px}.detail{display:flex;gap:14px;align-items:flex-start}.detail b{display:block;font-family:Georgia,serif;font-size:18px;font-weight:400;color:#f1dcae;margin-bottom:4px}.detail span{font-size:12px;line-height:1.6;color:#ffffffb8}.detail-icon{width:34px;height:34px;flex:0 0 34px;border:1px solid #ffffff50;border-radius:50%;display:grid;place-items:center;color:#f1dcae;font-size:14px}
+    .cta{padding:84px 20px;text-align:center;background:var(--deep);color:#fff}.cta .section-kicker{color:#d5bd87}.cta h2{color:#fff;max-width:700px;margin:18px auto}.cta p{color:#ffffffb7;font-size:14px;line-height:1.7;margin:15px auto 28px;max-width:560px}.footer{padding:30px clamp(22px,8vw,120px);display:flex;justify-content:space-between;gap:18px;align-items:center;background:#071d17;color:#ffffffa8;font-size:11px}.footer .brand{font-size:16px;color:#fff}.toast{position:fixed;z-index:30;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;background:#102e25;color:#fff;padding:14px 19px;border-radius:10px;font-size:13px;box-shadow:var(--shadow);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:780px){.nav{padding:18px 20px}.navlinks{display:none}.nav-cta{padding:10px 14px}.hero{min-height:650px;background-position:58% center}.hero-copy{padding:115px 24px 120px}.hero h1{font-size:58px}.section{padding:68px 22px}.intro,.details{grid-template-columns:1fr;gap:30px}.intro-card{min-height:290px}.section-head{display:block}.section-head p{margin-top:18px}.cards{grid-template-columns:1fr}.card{min-height:295px}.footer{align-items:flex-start;flex-direction:column}.cta{padding:70px 22px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="demo">PRÉVIA CONCEITUAL • NÃO É O SITE OFICIAL DO ENCANTO VERDE • FOTOS ILUSTRATIVAS</div>
+  <header class="nav">
+    <a class="brand" href="#inicio" aria-label="Encanto Verde, início"><span class="brand-mark">EV</span><span>Encanto Verde</span></a>
+    <nav class="navlinks" aria-label="Navegação principal"><a href="#sobre">O espaço</a><a href="#ocasioes">Celebrações</a><a href="#contato">Contato</a></nav>
+    <a class="nav-cta" href="#contato">Planeje seu evento <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow">Eventos que ficam na memória</div>
+        <h1>Seu momento<br>merece encanto.</h1>
+        <p>Uma proposta de apresentação para destacar o espaço, o buffet e os detalhes que tornam cada celebração especial.</p>
+        <div class="actions"><a class="btn" href="#contato">Conheça a proposta <span aria-hidden="true">&nbsp;↗</span></a><a class="btn btn-outline" href="#ocasioes">Ver ocasiões</a></div>
+        <div class="hero-note">Imagem ilustrativa criada para esta demonstração.</div>
+      </div>
+    </section>
+    <section class="section intro" id="sobre">
+      <div><div class="section-kicker">Um espaço para celebrar</div><h2>Receber bem começa nos detalhes.</h2><p>Esta página-conceito organiza em um só lugar as informações que ajudam famílias e empresas a imaginar seu evento, conhecer as possibilidades e pedir um orçamento com facilidade.</p><p>O conteúdo, as fotos reais, os serviços e as informações do espaço devem ser revisados pelo Encanto Verde antes de qualquer publicação.</p></div>
+      <div class="intro-card" role="img" aria-label="Imagem ilustrativa de uma recepção elegante"><span>Um cenário para celebrar</span></div>
+    </section>
+    <section class="section experiences" id="ocasioes">
+      <div class="section-head"><div><div class="section-kicker">Momentos especiais</div><h2>Uma celebração do seu jeito.</h2></div><p>Uma vitrine visual para apresentar diferentes ocasiões e ajudar cada visitante a encontrar o formato ideal.</p></div>
+      <div class="cards">
+        <article class="card"><small>01 · Celebrações</small><h3>Casamentos</h3><p>Um espaço para reunir quem faz parte da sua história.</p></article>
+        <article class="card"><small>02 · Conquistas</small><h3>Formaturas</h3><p>Uma noite especial para comemorar uma grande etapa.</p></article>
+        <article class="card"><small>03 · Encontros</small><h3>Eventos sociais</h3><p>Aniversários, confraternizações e encontros marcantes.</p></article>
+      </div>
+    </section>
+    <section class="section details">
+      <div class="details-panel"><div class="section-kicker">Planejamento simples</div><h2>Da primeira ideia ao grande dia.</h2><p>Uma estrutura clara pode reduzir dúvidas comuns e aproximar o visitante da equipe de atendimento.</p><div class="detail-list">
+        <div class="detail"><span class="detail-icon">1</span><div><b>Conte sua ideia</b><span>Data, tipo de evento e número estimado de convidados.</span></div></div>
+        <div class="detail"><span class="detail-icon">2</span><div><b>Converse com a equipe</b><span>O botão de contato pode levar ao canal oficial escolhido pelo negócio.</span></div></div>
+        <div class="detail"><span class="detail-icon">3</span><div><b>Monte seu orçamento</b><span>Apresente opções e próximos passos de forma organizada.</span></div></div>
+      </div></div>
+      <div><div class="section-kicker">Mais clareza para o visitante</div><h2>Informações importantes, sem procurar em vários lugares.</h2><p style="color:var(--muted);line-height:1.8;font-size:15px">Na versão final, esta área pode trazer endereço completo, fotos autorizadas, capacidade, cardápios, estrutura disponível, perguntas frequentes e avaliações selecionadas com a aprovação do cliente.</p><a class="btn" href="#contato" style="margin-top:10px">Ver chamada de contato</a></div>
+    </section>
+    <section class="cta" id="contato"><div class="section-kicker">Vamos conversar?</div><h2>O próximo evento pode começar com uma boa ideia.</h2><p>Esta é uma demonstração visual. O contato está desativado até a equipe confirmar o canal, o texto e as informações oficiais.</p><button class="btn" id="contactBtn" type="button">Simular pedido de orçamento&nbsp; ↗</button></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#inicio"><span class="brand-mark">EV</span><span>Encanto Verde</span></a><span>Conceito demonstrativo criado por Alexsander Souza · Imagens ilustrativas · Não oficial</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Demonstração: o canal de contato será configurado após aprovação.</div>
+  <script>const button=document.querySelector('#contactBtn');const toast=document.querySelector('#toast');let timer;button.addEventListener('click',()=>{toast.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('show'),3200)});</script>
+</body>
+</html>
